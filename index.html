@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <title>Trợ lý học tập</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Nạp Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <!-- Nạp JS chính (defer để chạy sau khi DOM sẵn sàng) -->
+  <script src="study.js" defer></script>
+</head>
+<body>
+  <!-- Thanh nút điều khiển -->
+  <div class="controls">
+    <input id="topicInput" placeholder="Nhập chủ đề học..." />
+    <button id="btnStart">Bắt đầu học</button>
+    <button id="btnPause">Tạm dừng</button>
+    <button id="btnEnd">Kết thúc & lưu</button>
+  </div>
+
+  <!-- Dashboard -->
+  <div class="dashboard">
+    <div>
+      <h3>Biểu đồ 7 ngày gần nhất (phút)</h3>
+      <canvas id="weeklyChart" height="180"></canvas>
+    </div>
+
+    <div>
+      <h3>Lịch sử phiên học</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Thời gian</th>
+            <th>Phút</th>
+            <th>Chủ đề</th>
+          </tr>
+        </thead>
+        <tbody id="historyBody"></tbody>
+      </table>
+    </div>
+  </div>
+</body>
+</html>
